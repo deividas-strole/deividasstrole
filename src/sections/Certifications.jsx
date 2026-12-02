@@ -10,70 +10,199 @@ const credentials = [
     "title": "AI Fluency: Framework and Foundations",
     "image": "/images/certifications/anthropic/ai-fluency-framework-foundations.webp",
     "url": "https://academy.claude.com/verify/c846770a1d1cfc213ef832bf59ddf802",
-    "category": "Foundations"
+    "category": "Foundations",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
   },
   {
     "title": "AI Capabilities and Limitations",
     "image": "/images/certifications/anthropic/ai-capabilities-and-limitations.webp",
     "url": "https://academy.claude.com/verify/bcaa315693964b70cd42c2a89d61c081",
-    "category": "Foundations"
+    "category": "Foundations",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
   },
   {
     "title": "Building Effective Human-Agent Teams (Beta)",
     "image": "/images/certifications/anthropic/building-effective-human-agent-teams.webp",
     "url": "https://academy.claude.com/verify/31626626e89977c457bad71ea0370de9",
-    "category": "Foundations"
+    "category": "Foundations",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
   },
   {
     "title": "Claude Code in Action",
     "image": "/images/certifications/anthropic/claude-code-in-action.webp",
     "url": "https://academy.claude.com/verify/0e48e9c60e601d5c58084cbf33b49f46",
-    "category": "Development"
+    "category": "Development",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
   },
   {
     "title": "Introduction to Model Context Protocol",
     "image": "/images/certifications/anthropic/introduction-to-model-context-protocol.webp",
     "url": "https://academy.claude.com/verify/3714b381029aee11759f78a982347319",
-    "category": "Development"
+    "category": "Development",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
   },
   {
     "title": "Model Context Protocol: Advanced Topics",
     "image": "/images/certifications/anthropic/model-context-protocol-advanced-topics.webp",
     "url": "https://academy.claude.com/verify/fcf98dc7f110ef1676b6ed4cfeff3afe",
-    "category": "Development"
+    "category": "Development",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
   },
   {
     "title": "Deploying Claude Enterprise with Confidence: The Five Decisions That Shape Your Rollout",
     "image": "/images/certifications/anthropic/deploying-claude-enterprise-with-confidence.webp",
     "url": "https://academy.claude.com/verify/96b9da8850b3464d1e42e624b5c976c3",
-    "category": "Automation"
+    "category": "Automation",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
   },
   {
     "title": "Tool Use with the Messages API",
     "image": "/images/certifications/anthropic/tool-use-with-the-messages-api.webp",
     "url": "https://academy.claude.com/verify/65f95036f12d0b508a3693c1a3974608",
-    "category": "Development"
+    "category": "Development",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
   },
   {
     "title": "Introduction to Evals",
     "image": "/images/certifications/anthropic/introduction-to-evals.webp",
     "url": "https://academy.claude.com/verify/11e18bba6de5e3c29e94d0efcaee891c",
-    "category": "Development"
+    "category": "Development",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
   },
   {
     "title": "Introduction to Claude Cowork",
     "image": "/images/certifications/anthropic/introduction-to-claude-cowork.webp",
     "url": "https://academy.claude.com/verify/dd344430b58d65d765a2beb0d747a735",
-    "category": "Automation"
+    "category": "Automation",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
+  },
+  {
+    "title": "Claude 101",
+    "image": "/images/certifications/anthropic/claude-101.webp",
+    "url": "https://academy.claude.com/verify/1cf3737bb1e381db8d0b310e0d1eab96",
+    "category": "Foundations",
+    "issuer": "Anthropic",
+    "width": 1024,
+    "height": 750
+  },
+  {
+    "title": "Claude Code 101",
+    "image": "/images/certifications/anthropic/claude-code-101.webp",
+    "url": "https://academy.claude.com/verify/bffc0498391fb1a14774c6270c99bbe4",
+    "category": "Development",
+    "issuer": "Anthropic",
+    "width": 1024,
+    "height": 750
+  },
+  {
+    "title": "Claude Platform 101",
+    "image": "/images/certifications/anthropic/claude-platform-101.webp",
+    "url": "https://academy.claude.com/verify/3a731b98a7098cb88f3c2ff121869576",
+    "category": "Development",
+    "issuer": "Anthropic",
+    "width": 1024,
+    "height": 750
+  },
+  {
+    "title": "Introduction to Claude Tag",
+    "image": "/images/certifications/anthropic/introduction-to-claude-tag.webp",
+    "url": "https://academy.claude.com/verify/5c9963498f12ed1f5c9d76f63cb0ef0d",
+    "category": "Automation",
+    "issuer": "Anthropic",
+    "width": 1024,
+    "height": 750
+  },
+  {
+    "title": "AI Fluency for Builders",
+    "image": "/images/certifications/anthropic/ai-fluency-for-builders.webp",
+    "url": "https://academy.claude.com/verify/99f8961fd0a9198187f55faf7539c5c6",
+    "category": "Development",
+    "issuer": "Anthropic",
+    "width": 1024,
+    "height": 750
+  },
+  {
+    "title": "AI Fluency for Creative Work",
+    "image": "/images/certifications/anthropic/ai-fluency-for-creative-work.webp",
+    "url": "https://academy.claude.com/verify/b7bf2eccf5395c56df0cc74c8252242f",
+    "category": "Foundations",
+    "issuer": "Anthropic",
+    "width": 1024,
+    "height": 750
+  },
+  {
+    "title": "Get Started with Codex",
+    "image": "/images/certifications/openai/get-started-with-codex.webp",
+    "url": null,
+    "category": "Development",
+    "issuer": "OpenAI Academy",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "title": "Use Case Discovery and Solution Scoping",
+    "image": "/images/certifications/openai/use-case-discovery-and-solution-scoping.webp",
+    "url": null,
+    "category": "Automation",
+    "issuer": "OpenAI Academy",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "title": "AI Foundations",
+    "image": "/images/certifications/openai/ai-foundations.webp",
+    "url": null,
+    "category": "Foundations",
+    "issuer": "OpenAI Academy",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "title": "Introduction to Generative AI",
+    "image": "/images/certifications/google/introduction-to-generative-ai.webp",
+    "url": null,
+    "category": "Foundations",
+    "issuer": "Google Cloud",
+    "width": 850,
+    "height": 735
+  },
+  {
+    "title": "Machine Learning Operations (MLOps) for Generative AI",
+    "image": "/images/certifications/google/mlops-for-generative-ai.webp",
+    "url": null,
+    "category": "Development",
+    "issuer": "Google Cloud",
+    "width": 842,
+    "height": 745
   }
 ];
-const categories = ["All", "Foundations", "Development", "Automation"];
+const categories = ["All", "Anthropic", "OpenAI Academy", "Google Cloud", "Foundations", "Development", "Automation"];
 
 const Certifications = () => {
   const [category, setCategory] = useState("All");
   const sectionRef = useRef(null);
   const visible = credentials.filter((credential) =>
-    category === "All" || credential.category === category
+    category === "All" || credential.category === category || credential.issuer === category
   );
 
   useGSAP(() => {
@@ -90,10 +219,10 @@ const Certifications = () => {
         <div className="flex flex-col items-center gap-5 text-center">
           <p className="hero-badge !whitespace-normal">Continuous Learning &amp; Professional Development</p>
           <h2 id="certifications-heading" className="font-semibold md:text-5xl text-3xl">AI Certifications &amp; Credentials</h2>
-          <p className="max-w-2xl text-white-50">Ten Anthropic Claude Academy course completion badges in AI foundations, application development, model integration, evaluations, and enterprise automation.</p>
+          <p className="max-w-2xl text-white-50">{credentials.length} AI learning credentials from Anthropic, OpenAI Academy, and Google Cloud, covering AI foundations, application development, model integration, evaluations, enterprise automation, and MLOps.</p>
         </div>
         <div className="certification-gallery mt-10">
-          <div className="flex flex-wrap justify-center gap-3" role="group" aria-label="Filter credentials by category">
+          <div className="flex flex-wrap justify-center gap-3" role="group" aria-label="Filter credentials by provider or topic">
             {categories.map((item) => (
               <button key={item} type="button" aria-pressed={category === item}
                 onClick={() => setCategory(item)}
@@ -105,16 +234,16 @@ const Certifications = () => {
           <p className="mt-4 text-center text-sm text-white-50" aria-live="polite">{visible.length} of {credentials.length} credentials</p>
           <div className="grid grid-cols-1 gap-6 mt-6 sm:grid-cols-2 lg:grid-cols-3">
             {visible.map((credential) => (
-              <article key={credential.url} className="card-border flex min-w-0 flex-col rounded-xl p-4 transition-colors hover:border-blue-50">
+              <article key={credential.image} className="card-border flex min-w-0 flex-col rounded-xl p-4 transition-colors hover:border-blue-50">
                 <img src={import.meta.env.BASE_URL + credential.image.slice(1)}
-                  alt={`Claude Academy course completion badge: ${credential.title}`}
-                  width="800" height="586" loading="lazy" decoding="async"
-                  className="w-full h-auto rounded-lg" />
+                  alt={`${credential.issuer} badge: ${credential.title}`}
+                  width={credential.width} height={credential.height} loading="lazy" decoding="async"
+                  className="w-full h-48 object-contain rounded-lg" />
                 <h3 className="mt-4 text-lg font-semibold">{credential.title}</h3>
-                <p className="mt-1 mb-4 text-sm text-white-50">Anthropic</p>
-                <a href={credential.url} target="_blank" rel="noopener noreferrer"
+                <p className="mt-1 mb-4 text-sm text-white-50">{credential.issuer}</p>
+                <a href={credential.url || import.meta.env.BASE_URL + credential.image.slice(1)} target="_blank" rel="noopener noreferrer"
                   className="mt-auto self-start text-sm font-semibold text-white-50 underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-                  Verify credential <span aria-hidden="true">↗</span>
+                  {credential.url ? "Verify credential" : "View badge"} <span aria-hidden="true">↗</span>
                   <span className="sr-only">: {credential.title} (opens in a new tab)</span>
                 </a>
               </article>
