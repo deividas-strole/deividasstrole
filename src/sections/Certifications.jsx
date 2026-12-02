@@ -153,7 +153,7 @@ const credentials = [
   {
     "title": "Get Started with Codex",
     "image": "/images/certifications/openai/get-started-with-codex.webp",
-    "url": null,
+    "url": "https://oaiacademy.credential.net/f2a00f67-8f1a-4cd3-a5cf-ab7063f1494b#acc.8m9JIK5v",
     "category": "Development",
     "issuer": "OpenAI Academy",
     "width": 400,
@@ -162,7 +162,7 @@ const credentials = [
   {
     "title": "Use Case Discovery and Solution Scoping",
     "image": "/images/certifications/openai/use-case-discovery-and-solution-scoping.webp",
-    "url": null,
+    "url": "https://oaiacademy.credential.net/659f086f-f833-4c51-97c7-c40bd54c6133#acc.OblTrA8Q",
     "category": "Automation",
     "issuer": "OpenAI Academy",
     "width": 400,
@@ -171,7 +171,7 @@ const credentials = [
   {
     "title": "AI Foundations",
     "image": "/images/certifications/openai/ai-foundations.webp",
-    "url": null,
+    "url": "https://oaiacademy.credential.net/f12fce48-9ea0-4073-b5c1-f9bdb958faf6#acc.nU3gyMJl",
     "category": "Foundations",
     "issuer": "OpenAI Academy",
     "width": 400,
@@ -180,7 +180,7 @@ const credentials = [
   {
     "title": "Introduction to Generative AI",
     "image": "/images/certifications/google/introduction-to-generative-ai.webp",
-    "url": null,
+    "url": "https://www.skills.google/public_profiles/edf9da36-7210-4058-aa4f-8eb7e724068a/badges/30040961",
     "category": "Foundations",
     "issuer": "Google Cloud",
     "width": 850,
@@ -189,7 +189,7 @@ const credentials = [
   {
     "title": "Machine Learning Operations (MLOps) for Generative AI",
     "image": "/images/certifications/google/mlops-for-generative-ai.webp",
-    "url": null,
+    "url": "https://www.skills.google/public_profiles/edf9da36-7210-4058-aa4f-8eb7e724068a/badges/30041093",
     "category": "Development",
     "issuer": "Google Cloud",
     "width": 842,
@@ -235,15 +235,17 @@ const Certifications = () => {
           <div className="grid grid-cols-1 gap-6 mt-6 sm:grid-cols-2 lg:grid-cols-3">
             {visible.map((credential) => (
               <article key={credential.image} className="card-border flex min-w-0 flex-col rounded-xl p-4 transition-colors hover:border-blue-50">
-                <img src={import.meta.env.BASE_URL + credential.image.slice(1)}
+                <a href={credential.url} target="_blank" rel="noopener noreferrer" className="block rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white" aria-label={`Verify credential: ${credential.title} (opens in a new tab)`}>
+                  <img src={import.meta.env.BASE_URL + credential.image.slice(1)}
                   alt={`${credential.issuer} badge: ${credential.title}`}
                   width={credential.width} height={credential.height} loading="lazy" decoding="async"
                   className="w-full h-48 object-contain rounded-lg" />
+                </a>
                 <h3 className="mt-4 text-lg font-semibold">{credential.title}</h3>
                 <p className="mt-1 mb-4 text-sm text-white-50">{credential.issuer}</p>
-                <a href={credential.url || import.meta.env.BASE_URL + credential.image.slice(1)} target="_blank" rel="noopener noreferrer"
+                <a href={credential.url} target="_blank" rel="noopener noreferrer"
                   className="mt-auto self-start text-sm font-semibold text-white-50 underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-                  {credential.url ? "Verify credential" : "View badge"} <span aria-hidden="true">↗</span>
+                  Verify credential <span aria-hidden="true">↗</span>
                   <span className="sr-only">: {credential.title} (opens in a new tab)</span>
                 </a>
               </article>
