@@ -151,6 +151,69 @@ const credentials = [
     "height": 750
   },
   {
+    "title": "AI Fluency for Educators",
+    "image": "/images/certifications/anthropic/ai-fluency-for-educators.webp",
+    "url": "https://academy.claude.com/verify/41d4a14d6449d08e3d71395018554eee",
+    "category": "Foundations",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
+  },
+  {
+    "title": "AI Fluency for pK-12 Educators",
+    "image": "/images/certifications/anthropic/ai-fluency-for-k-12-educators.webp",
+    "url": "https://academy.claude.com/verify/5b3a056ef1f76d3ba24e17d97a53f3bd",
+    "category": "Foundations",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
+  },
+  {
+    "title": "AI Fluency for Nonprofits",
+    "image": "/images/certifications/anthropic/ai-fluency-for-nonprofits.webp",
+    "url": "https://academy.claude.com/verify/44329e2f9f1b052cf0b16314a7c6b24b",
+    "category": "Automation",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
+  },
+  {
+    "title": "AI Fluency for Small Businesses",
+    "image": "/images/certifications/anthropic/ai-fluency-for-small-businesses.webp",
+    "url": "https://academy.claude.com/verify/cf38fb3180bc216a8570995d60039327",
+    "category": "Automation",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
+  },
+  {
+    "title": "AI Fluency for Students",
+    "image": "/images/certifications/anthropic/ai-fluency-for-students.webp",
+    "url": "https://academy.claude.com/verify/adbee752717dff18ab605807101bb20f",
+    "category": "Foundations",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
+  },
+  {
+    "title": "Claude with Amazon Bedrock",
+    "image": "/images/certifications/anthropic/claude-with-amazon-bedrock.webp",
+    "url": "https://academy.claude.com/verify/ad228f3c4acb23f22ca4ab54e128d661",
+    "category": "Development",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
+  },
+  {
+    "title": "Teaching AI Fluency",
+    "image": "/images/certifications/anthropic/teaching-ai-fluency.webp",
+    "url": "https://academy.claude.com/verify/8f1bdff8b04b062f24b4887b3dc6900e",
+    "category": "Foundations",
+    "issuer": "Anthropic",
+    "width": 800,
+    "height": 586
+  },
+  {
     "title": "Get Started with Codex",
     "image": "/images/certifications/openai/get-started-with-codex.webp",
     "url": "https://oaiacademy.credential.net/f2a00f67-8f1a-4cd3-a5cf-ab7063f1494b#acc.8m9JIK5v",
