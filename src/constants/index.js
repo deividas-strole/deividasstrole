@@ -324,7 +324,7 @@ export const socialLinks = [
   },
   {
     name: "Facebook",
-    url: "https://www.facebook.com/deividasstrole/",
+    url: "https://www.facebook.com/deividasstrole.dev/",
     icon: faFacebookF,
   }
 ];
