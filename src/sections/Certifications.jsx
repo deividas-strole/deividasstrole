@@ -295,8 +295,8 @@ const Certifications = () => {
             ))}
           </div>
           <p className="mt-4 text-center text-sm text-white-50" aria-live="polite">{visible.length} of {credentials.length} credentials</p>
-          <div className="grid grid-cols-1 gap-6 mt-6 sm:grid-cols-2 lg:grid-cols-3">
-            {visible.map((credential) => (
+          <div className="grid grid-cols-1 gap-4 mt-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+              {visible.map((credential) => (
               <article key={credential.image} className="card-border flex min-w-0 flex-col rounded-xl p-4 transition-colors hover:border-blue-50">
                 <a href={credential.url} target="_blank" rel="noopener noreferrer" className="block rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white" aria-label={`Verify credential: ${credential.title} (opens in a new tab)`}>
                   <img src={import.meta.env.BASE_URL + credential.image.slice(1)}
