@@ -282,7 +282,7 @@ const Certifications = () => {
         <div className="flex flex-col items-center gap-5 text-center">
           <p className="hero-badge !whitespace-normal">Continuous Learning &amp; Professional Development</p>
           <h2 id="certifications-heading" className="font-semibold md:text-5xl text-3xl">AI Certifications &amp; Credentials</h2>
-          <p className="max-w-2xl text-white-50">{credentials.length} AI learning credentials from Anthropic, OpenAI Academy, and Google Cloud, covering AI foundations, application development, model integration, evaluations, enterprise automation, and MLOps.</p>
+          <p className="max-w-2xl text-white-50">{credentials.length} AI learning credentials from Anthropic, OpenAI Academy, and Google Cloud, covering AI foundations, application development, model integration, evaluations, enterprise automation, responsible AI adoption, and MLOps.</p>
         </div>
         <div className="certification-gallery mt-10">
           <div className="flex flex-wrap justify-center gap-3" role="group" aria-label="Filter credentials by provider or topic">
