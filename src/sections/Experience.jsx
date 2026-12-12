@@ -129,6 +129,25 @@ const Experience = () => {
                           {card.company}
                           {/*Responsibilities*/}
                         </p>
+                        {card.website && (
+                          <p className="mt-1 text-sm text-white-50 break-words">
+                            {card.website.url ? (
+                              <a
+                                href={card.website.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-[#839CB5] underline underline-offset-4 hover:text-white"
+                              >
+                                {card.website.label}
+                              </a>
+                            ) : (
+                              <span>{card.website.label}</span>
+                            )}
+                            {card.website.alternate && (
+                              <span> ({card.website.alternate})</span>
+                            )}
+                          </p>
+                        )}
                         <ul className="list-disc ms-5 mt-5 flex flex-col gap-5 text-white-50">
                           {card.responsibilities.map(
                             (responsibility, index) => (
