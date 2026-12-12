@@ -196,9 +196,12 @@ const expCards = [
       "Develop practical AI solutions, modern websites, custom software, SEO, and digital growth tools for businesses.",
       "Work on frontend and backend development, website development, web application architecture, API design, and database integration.",
       "Handle deployment, performance optimization, and technical maintenance.",
-      "Create clean, reliable, and practical digital solutions that improve online presence, streamline workflows, and support business growth.",
-      "Website: lakeapps.com"
-    ]
+      "Create clean, reliable, and practical digital solutions that improve online presence, streamline workflows, and support business growth."
+    ],
+    "website": {
+      "label": "lakeapps.com",
+      "url": "https://lakeapps.com/"
+    }
   },
   {
     "review": "Developed SaaS platforms for business clients using Java, Spring Boot, and React.",
@@ -212,7 +215,12 @@ const expCards = [
       "FunnelSensai (October 2024 - May 2025): developed statistical management software for business clients using Java, Spring Boot, JavaScript, React, CSS, and MySQL.",
       "YEAH (from May 2025): developed automated engagement and accountability software using Java, Spring Boot, TypeScript, React, CSS, MySQL, and AWS.",
       "Used Jira and GitHub for project and version management, and Figma for design."
-    ]
+    ],
+    "website": {
+      "label": "ehnovations.com",
+      "url": "https://ehnovations.com/",
+      "alternate": "wemakegoodsoftware.com"
+    }
   },
   {
     "review": "Developed and maintained WordPress websites with a focus on SEO, security, and performance.",
@@ -227,7 +235,10 @@ const expCards = [
       "Handled full website deployment, including server installation and configuration.",
       "Managed site security and implemented privacy, cookie, and GDPR policies to support compliance and protect user data.",
       "Took ownership of website maintenance, performance monitoring, and ongoing improvements to meet evolving business needs."
-    ]
+    ],
+    "website": {
+      "label": "visitormaker.com"
+    }
   }
 ];
 
