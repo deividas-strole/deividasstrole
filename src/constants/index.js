@@ -186,44 +186,49 @@ const techStackIcons = [
 
 const expCards = [
   {
-    review: "Deividas brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
-    imgPath: "/images/exp1.png",
-    logoPath: "/images/logo1.png",
-    title: "Full Stack Developer",
-    date: "October 2024 - Present",
-    company: "We Make Good Software",
-    responsibilities: [
-      "Developed two SAS platforms: Funel Sensai and YEAH.",
-      "Backend: Java, Spring Boot, MySQL.",
-      "Frontend: JavaScript, TypeScript, React, Figma.",
-    ],
+    "review": "Full-stack software engineering and practical digital solutions for businesses.",
+    "imgPath": "/images/exp1.png",
+    "logoPath": "/images/logo1.png",
+    "title": "Full Stack Software Engineer",
+    "date": "April 2026 - Present",
+    "company": "Lake Apps",
+    "responsibilities": [
+      "Develop practical AI solutions, modern websites, custom software, SEO, and digital growth tools for businesses.",
+      "Work on frontend and backend development, website development, web application architecture, API design, and database integration.",
+      "Handle deployment, performance optimization, and technical maintenance.",
+      "Create clean, reliable, and practical digital solutions that improve online presence, streamline workflows, and support business growth.",
+      "Website: lakeapps.com"
+    ]
   },
   {
-    review: "Deividas's contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
-    imgPath: "/images/exp2.png",
-    logoPath: "/images/logo2.png",
-    title: "WordPress Developer & SEO Specialist",
-    date: "April 2015 - September 2024",
-    company: "VisitorMaker, JetWait, BridesAgency",
-    responsibilities: [
-      "Worked on multiple web projects.",
-      "Technologies used: WordPress, PHP, MySQL, HTML5, CSS3.",
-      "Achieved #1 and #4 global rankings for high-value keywords through organic SEO strategies and web design optimization.",
-    ],
+    "review": "Developed SaaS platforms for business clients using Java, Spring Boot, and React.",
+    "imgPath": "/images/exp2.png",
+    "logoPath": "/images/logo2.png",
+    "title": "Junior Software Engineer",
+    "date": "June 2024 - March 2026",
+    "company": "We Make Good Software",
+    "responsibilities": [
+      "Developed multiple SaaS platforms, including FunnelSensai and YEAH.",
+      "FunnelSensai (October 2024 - May 2025): developed statistical management software for business clients using Java, Spring Boot, JavaScript, React, CSS, and MySQL.",
+      "YEAH (from May 2025): developed automated engagement and accountability software using Java, Spring Boot, TypeScript, React, CSS, MySQL, and AWS.",
+      "Used Jira and GitHub for project and version management, and Figma for design."
+    ]
   },
   {
-    review: "Deividas’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
-    imgPath: "/images/exp3.png",
-    logoPath: "/images/logo3.png",
-    title: "IT Support & Web Administrator",
-    date: "July 2008 - March 2015",
-    company: "Pociunas Insurance Services",
-    responsibilities: [
-      "Managed Windows Server environment and maintained network infrastructure for 20+ workstations.",
-      "Maintained company websites including code modifications, bug fixes, and updates.",
-      "Managed company social media presence and digital marketing initiatives.",
-    ],
-  },
+    "review": "Developed and maintained WordPress websites with a focus on SEO, security, and performance.",
+    "imgPath": "/images/exp3.png",
+    "logoPath": "/images/logo3.png",
+    "title": "Web Developer",
+    "date": "January 2015 - May 2024",
+    "company": "Visitor Maker",
+    "responsibilities": [
+      "Developed and maintained a dynamic WordPress website, integrating custom HTML and CSS features for responsive design.",
+      "Implemented SEO strategies to improve search visibility and performance.",
+      "Handled full website deployment, including server installation and configuration.",
+      "Managed site security and implemented privacy, cookie, and GDPR policies to support compliance and protect user data.",
+      "Took ownership of website maintenance, performance monitoring, and ongoing improvements to meet evolving business needs."
+    ]
+  }
 ];
 
 const expLogos = [
