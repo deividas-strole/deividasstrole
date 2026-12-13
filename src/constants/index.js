@@ -212,8 +212,8 @@ const expCards = [
     "company": "We Make Good Software",
     "responsibilities": [
       "Developed multiple SaaS platforms, including FunnelSensai and YEAH.",
-      "FunnelSensai (October 2024 - May 2025): developed statistical management software for business clients using Java, Spring Boot, JavaScript, React, CSS, and MySQL.",
-      "YEAH (from May 2025): developed automated engagement and accountability software using Java, Spring Boot, TypeScript, React, CSS, MySQL, and AWS.",
+      "FunnelSensai: developed statistical management software for business clients using Java, Spring Boot, JavaScript, React, CSS, and MySQL.",
+      "YEAH: developed automated engagement and accountability software using Java, Spring Boot, TypeScript, React, CSS, MySQL, and AWS.",
       "Used Jira and GitHub for project and version management, and Figma for design."
     ],
     "website": {
@@ -230,7 +230,7 @@ const expCards = [
     "date": "January 2015 - May 2024",
     "company": "Visitor Maker",
     "responsibilities": [
-      "Developed and maintained a dynamic WordPress website, integrating custom HTML and CSS features for responsive design.",
+      "Developed and maintained dynamic WordPress websites, integrating custom HTML and CSS features for responsive design.",
       "Implemented SEO strategies to improve search visibility and performance.",
       "Handled full website deployment, including server installation and configuration.",
       "Managed site security and implemented privacy, cookie, and GDPR policies to support compliance and protect user data.",
