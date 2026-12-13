@@ -237,7 +237,8 @@ const expCards = [
       "Took ownership of website maintenance, performance monitoring, and ongoing improvements to meet evolving business needs."
     ],
     "website": {
-      "label": "visitormaker.com"
+      "label": "visitormaker.com",
+      "url": "https://visitormaker.com/"
     }
   }
 ];
