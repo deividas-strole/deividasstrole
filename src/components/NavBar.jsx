@@ -58,6 +58,14 @@ const NavBar = () => {
           </nav>
 
           <a
+              href="#publications"
+              className="lg:hidden text-sm text-white-50 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              onClick={(e) => scrollToSection(e, "publications")}
+          >
+            Publications
+          </a>
+
+          <a
               href="#contact"
               className="contact-btn group"
               onClick={(e) => scrollToSection(e, "contact")}

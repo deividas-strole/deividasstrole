@@ -3,6 +3,7 @@ import Footer from "./sections/Footer";
 import Contact from "./sections/Contact";
 import TechStack from "./sections/TechStack";
 import Certifications from "./sections/Certifications";
+import Publications from "./sections/Publications";
 import Experience from "./sections/Experience";
 import Hero from "./sections/Hero";
 import ShowcaseSection from "./sections/ShowcaseSection";
@@ -23,6 +24,7 @@ const App = () => {
             <Experience />
             {!isMobile && <TechStack />}
             <Certifications />
+            <Publications />
             {/*<Testimonials />*/}
             <Contact />
             <Footer />

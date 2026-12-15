@@ -17,6 +17,10 @@ const navLinks = [
     name: "Certifications",
     link: "#certifications",
   },
+  {
+    name: "Publications",
+    link: "#publications",
+  },
   // {
   //   name: "Testimonials",
   //   link: "#testimonials",
